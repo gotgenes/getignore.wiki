@@ -36,7 +36,7 @@ You will find the artifacts in the `dist/` subdirectory.
 
 # Create a GitHub Release
 
-Make [a new GitHub Release](https://github.com/gotgenes/getignore/releases/new). Name the release after the version, "<major>.<minor>.<patch>".
+Make [a new GitHub Release](https://github.com/gotgenes/getignore/releases/new). Name the release after the version, `"<major>.<minor>.<patch>"`.
 
 Add highlights of what has changed in the new release since the last; you can borrow from the Changelog.
 
