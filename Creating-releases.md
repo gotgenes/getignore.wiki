@@ -1,7 +1,6 @@
 # Preparation
 
 * Ensure the `CHANGELOG.md` has all updates since the previous release. Follow the recommendations from https://keepachangelog.com/
-* Ensure the version in `getignore.go` has been updated to reflect the version to be released.
 
 
 # Tagging
