@@ -35,11 +35,17 @@ You will find the artifacts in the `dist/` subdirectory.
 
 # Create a GitHub Release
 
-Make [a new GitHub Release](https://github.com/gotgenes/getignore/releases/new). Name the release after the version, `"<major>.<minor>.<patch>"`.
+[The GitHub CLI](https://cli.github.com/) can help you quickly upload the artifacts and create the release:
+
+```
+VERSION=3.0.0; gh release create v${VERSION} dist/getignore-$VERSION-darwin-{amd64,arm64}.tar.gz dist/getignore-$VERSION-linux-{386,amd64,arm,arm64}.tar.gz dist/getignore-$VERSION-windows-amd64.zip
+```
+
+(Substitute `3.0.0` for the correct version number.)
+
+Name the release after the version, `"<major>.<minor>.<patch>"` (no v-prefix).
 
 Add highlights of what has changed in the new release since the last; you can borrow from the Changelog.
-
-Upload the appropriate distribution artifacts created in the step above.
 
 
 # Update the package repositories
