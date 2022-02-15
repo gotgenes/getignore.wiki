@@ -8,10 +8,12 @@
 Tag the appropriate commit with
 
 ```
-git tag -a -m "Release <major>.<minor>.<patch>" v<major>.<minor>.<patch>
+VERSION=5.0.1; git tag -am "Release $VERSION" v$VERSION
 ```
 
-and push with
+Substitute `5.0.1` for the correct version number of the format `"<major>.<minor>.<patch>"` (no v-prefix).
+
+Push with
 
 ```
 git push --follow-tags
@@ -38,10 +40,10 @@ You will find the artifacts in the `dist/` subdirectory.
 [The GitHub CLI](https://cli.github.com/) can help you quickly upload the artifacts and create the release:
 
 ```
-VERSION=3.0.0; gh release create v${VERSION} dist/getignore-$VERSION-darwin-{amd64,arm64}.tar.gz dist/getignore-$VERSION-linux-{386,amd64,arm,arm64}.tar.gz dist/getignore-$VERSION-windows-amd64.zip
+VERSION=5.0.1; gh release create v${VERSION} dist/getignore-$VERSION-darwin-{amd64,arm64}.tar.gz dist/getignore-$VERSION-linux-{386,amd64,arm,arm64}.tar.gz dist/getignore-$VERSION-windows-amd64.zip
 ```
 
-(Substitute `3.0.0` for the correct version number.)
+(Substitute `5.0.1` for the correct version number.)
 
 Name the release after the version, `"<major>.<minor>.<patch>"` (no v-prefix).
 
